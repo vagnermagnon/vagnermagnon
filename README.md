@@ -1,61 +1,64 @@
-# Olá, eu sou o Vagner Magnon 👋
+<h1 align="center">Vagner Magnon</h1>
 
-**Desenvolvedor Pleno** na **VS Telecom** · São Paulo, Brasil
+<p align="center">
+Desenvolvedor Pleno <b>PHP / Laravel · Node.js</b> · São Paulo, SP<br>
+Tecnólogo em Análise e Desenvolvimento de Sistemas (FATEC Zona Leste) · Pós-graduando em Engenharia de Software (USP/ESALQ)
+</p>
 
-Desenvolvo há mais de 5 anos aplicações web e APIs com **PHP (Laravel)**, **Node.js (NestJS)** e **MySQL**, cuidando do código até o deploy em produção. Atualmente faço pós-graduação em Engenharia de Software na USP/ESALQ.
+<p align="center">
+<a href="https://www.linkedin.com/in/vagner-magnon/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:vagnermagnon@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
+</p>
 
-A maior parte do meu código fica nos repositórios privados da empresa. Aqui você encontra meus projetos pessoais e acadêmicos.
+---
 
-### 💼 Experiência
+### Sobre mim
 
-**VS Telecom** (2021 – atual)
+Desenvolvo há mais de 5 anos na VS Telecom, onde entrei como analista júnior e hoje sou desenvolvedor pleno. Trabalho com sistemas internos, APIs REST, chatbots e relatórios, cuidando do código até o deploy em produção.
 
-- **Desenvolvedor Pleno** (2024 – atual)
-  - Desenvolvimento de softwares sob medida para as necessidades internas da empresa
-  - Criação de relatórios automatizados para otimizar processos e análises
-  - Deploy e gestão de aplicações e bancos MySQL em produção, com foco em estabilidade e performance
-- **Analista de Desenvolvimento Pleno I** (2023 – 2024)
-  - Chatbots em Node.js
-  - APIs REST com PHP (Laravel) e NestJS
-  - Telas em Blade (Laravel) e queries MySQL personalizadas para relatórios
-  - Deploy de aplicações em Ubuntu Server
-- **Analista Júnior** (2021 – 2023)
-  - Planejamento e desenvolvimento de um CRM próprio
-  - Documentação de APIs REST em PHP
-  - Manutenção de front-end em HTML, CSS e JavaScript
+- 💼 Back-end com **PHP (Laravel)** e **Node.js (NestJS)**, banco **MySQL** e servidores **Ubuntu**
+- 🎓 Cursando pós-graduação em **Engenharia de Software** na USP/ESALQ
+- 🔒 A maior parte do meu código fica nos repositórios privados da empresa. Aqui estão meus projetos pessoais e acadêmicos
 
-### 🛠️ Tecnologias
+<br>
 
-**Back-end**
+### Experiência
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+**Desenvolvedor Pleno** · VS Telecom · fev/2024 - atual<br>
+Softwares sob medida para as áreas internas da empresa, com foco em automação de processos.
 
-**Front-end**
+- Relatórios automatizados para otimizar processos e análises
+- Deploy de bancos MySQL em produção
+- Deploy e gestão de aplicações em produção, garantindo estabilidade e performance
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+**Analista de Desenvolvimento Pleno I** · VS Telecom · jan/2023 - fev/2024<br>
+APIs, chatbots e relatórios para os sistemas da empresa.
 
-**Banco de dados e infraestrutura**
+- Chatbots em Node.js
+- APIs REST com PHP (Laravel) e NestJS
+- Telas em Blade (Laravel) e queries MySQL personalizadas para relatórios
+- Deploy de aplicações em Ubuntu Server
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu%20Server-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+**Analista Júnior** · VS Telecom · set/2021 - jan/2023<br>
+Primeira experiência na empresa, do CRM ao front-end.
 
-### 📂 Projetos em destaque
+- Planejamento e desenvolvimento de um CRM próprio
+- Documentação de APIs REST em PHP
+- Manutenção de front-end em HTML, CSS e JavaScript
+
+<br>
+
+### Projetos
+
 - **[Projeto_filmes](https://github.com/vagnermagnon/Projeto_filmes)**: aplicação web em JavaScript sobre filmes
 - **[faculdade](https://github.com/vagnermagnon/faculdade)**: projetos da graduação, como Sistemas Operacionais, Estrutura de Dados, Banco de Dados, Teste de Software e um CRUD web em PHP
 
-### 🎓 Formação
-- Pós-graduação (MBA) em **Engenharia de Software** pela **USP/ESALQ** (em andamento)
-- Tecnólogo em **Análise e Desenvolvimento de Sistemas** pela **FATEC Zona Leste** (2019 – 2022)
+<br>
 
-### 📫 Contato
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vagner-magnon/)
-[![Gmail](https://img.shields.io/badge/vagnermagnon@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vagnermagnon@gmail.com)
+### Stack
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,nestjs,js,react,html,css,python,java,mysql,ubuntu,git,github" alt="PHP, Laravel, Node.js, NestJS, JavaScript, React, HTML, CSS, Python, Java, MySQL, Ubuntu, Git e GitHub"/>
+</p>
+
+<p align="center">APIs REST · Blade · Chatbots · Relatórios em MySQL · Deploy em Ubuntu Server</p>
