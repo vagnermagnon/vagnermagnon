@@ -32,6 +32,7 @@ A maior parte do meu código fica nos repositórios privados da empresa. Aqui vo
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
 **Front-end**
@@ -39,6 +40,7 @@ A maior parte do meu código fica nos repositórios privados da empresa. Aqui vo
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
 **Banco de dados e infraestrutura**
 
@@ -56,3 +58,4 @@ A maior parte do meu código fica nos repositórios privados da empresa. Aqui vo
 
 ### 📫 Contato
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vagner-magnon/)
+[![Gmail](https://img.shields.io/badge/vagnermagnon@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vagnermagnon@gmail.com)
