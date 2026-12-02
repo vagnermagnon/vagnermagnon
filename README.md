@@ -50,6 +50,7 @@ Primeira experiência na empresa, do CRM ao front-end.
 
 ### Projetos
 
+- **[search-with-IA](https://github.com/vagnermagnon/search-with-IA)**: assistente de estudos em Python que lê questões da tela (OCR do Windows) ou do texto copiado e responde com o Google Gemini
 - **[Projeto_filmes](https://github.com/vagnermagnon/Projeto_filmes)**: aplicação web em JavaScript sobre filmes
 - **[faculdade](https://github.com/vagnermagnon/faculdade)**: projetos da graduação, como Sistemas Operacionais, Estrutura de Dados, Banco de Dados, Teste de Software e um CRUD web em PHP
 
